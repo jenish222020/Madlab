@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quiz App</string>
+
+    <string name="welcome_title">Quiz Challenge</string>
+    <string name="welcome_subtitle">Test your knowledge with our timed quiz!</string>
+    <string name="welcome_description">Answer 10 questions before time runs out.\nEach question has a 15-second limit.</string>
+    <string name="btn_start">Start Quiz</string>
+
+    <string name="question_format">Question %1$d of %2$d</string>
+    <string name="timer_format">%1$ds</string>
+    <string name="score_format">Score: %1$d</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_finish">See Results</string>
+
+    <string name="result_title">Quiz Complete!</string>
+    <string name="result_score_format">%1$d / %2$d</string>
+    <string name="result_perfect">Perfect Score!</string>
+    <string name="result_great">Great Job!</string>
+    <string name="result_good">Good Effort!</string>
+    <string name="result_try_again">Keep Practicing!</string>
+    <string name="btn_play_again">Play Again</string>
+    <string name="btn_home">Home</string>
+
+    <string name="correct_feedback">Correct!</string>
+    <string name="wrong_feedback">Wrong!</string>
+    <string name="time_up">Time\'s Up!</string>
+
+    <string name="your_answer">Your Answer</string>
+    <string name="correct_answer">Correct Answer</string>
+    <string name="btn_continue">Continue</string>
+</resources>
